@@ -1,0 +1,17 @@
+{
+  "name": "api-transactional-outbox-saga",
+  "displayName": "Transactional Outbox Pattern and Distributed Saga Orchestration (Mẫu Transactional Outbox và Điều phối Saga Phân tán)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-transactional-outbox-saga",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Transactional Outbox Pattern and Distributed Saga Orchestration | Mẫu Transactional Outbox và Điều phối Saga Phân tán - Đảm bảo tính nhất quán nguyên tử giữa ghi cơ sở dữ liệu và phát",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-transactional-outbox-saga (Mẫu Transactional Outbox và Điều phối Saga Phân tán) to my current task",
+    "Validate inputs and checklist for api-transactional-outbox-saga"
+  ]
+}
